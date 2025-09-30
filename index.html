@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">MyPortfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+  <!-- Home Section -->
+<section id="home" class="home">
+  <div class="intro">
+    <img src="profile.png" alt="My Photo" class="profile-pic">
+    <h2>Hi, I'm <span>Your Name</span></h2>
+    <h3>Web Developer | Designer | Creator</h3>
+    <p>
+      I love building clean, responsive, and user-friendly websites. 
+      Always learning and improving my skills.
+    </p>
+    <div class="cta-buttons">
+      <button onclick="scrollToSection('contact')">Hire Me</button>
+      <a href="resume.pdf" target="_blank" class="resume-btn">View Resume</a>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer learning HTML, CSS, and JavaScript. 
+      This portfolio is a practice project to showcase my skills.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Project 1</h3>
+        <p>Basic website using HTML & CSS</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 2</h3>
+        <p>JavaScript DOM manipulation example</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 3</h3>
+        <p>Responsive web design practice</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMsg"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Portfolio | Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
